@@ -1,0 +1,1 @@
+import{r,e,f as t,p as s}from"./main-DpUovenF.js";const i={get parse(){return e("7.3.0","utils.url.parse is deprecated, use native URL API instead."),s},get format(){return e("7.3.0","utils.url.format is deprecated, use native URL API instead."),t},get resolve(){return e("7.3.0","utils.url.resolve is deprecated, use native URL API instead."),r}};export{i as u};

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "assetsUrl": "./resources/",
+  "title": "云江剑客行",
+  "gameId": "79de6503-1d9a-440d-968b-a891f37c7d31",
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "graphicsRendering": {
+    "mode": "auto",
+    "fixedScale": 1,
+    "autoMaxScale": 2,
+    "antialias": true,
+    "imageSampling": "auto",
+    "chineseLineBreak": true,
+    "frameRate": 60,
+    "effectQuality": "high"
+  },
+  "autoSave": {
+    "enabled": true,
+    "intervalSeconds": 300
+  },
+  "backgroundColor": "#000000",
+  "window": {
+    "lockAspectRatio": false,
+    "allowMaximize": true,
+    "allowFullscreen": true,
+    "launchMode": "windowed"
+  },
+  "cursor": {
+    "mode": "system",
+    "image": "",
+    "imagePixelRatio": 1,
+    "imageSize": {
+      "width": 24,
+      "height": 24
+    },
+    "hotspot": {
+      "x": 0,
+      "y": 0
+    },
+    "fallback": "default",
+    "css": "",
+    "cssImagePixelRatio": 1,
+    "cssImageSize": {
+      "width": 24,
+      "height": 24
+    }
+  },
+  "encryption": null,
+  "analytics": {
+    "official": true,
+    "gameVersion": "1.0.0"
+  },
+  "uiPlatform": "desktop",
+  "steam": {
+    "enabled": false,
+    "appId": ""
+  }
+}

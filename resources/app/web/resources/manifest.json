@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "buildId": "2026-12-28T16:11:41.481Z-2d679e",
+  "engineVersion": "1.0.0",
+  "title": "云江剑客行",
+  "gameId": "79de6503-1d9a-440d-968b-a891f37c7d31",
+  "entryChapter": "开始",
+  "chapters": [
+    {
+      "id": "开始",
+      "sourceId": "54e68944-8b9f-4566-96cd-6a7fad16f116",
+      "name": "开始",
+      "file": "chapters/f2b00f3a6d33.json",
+      "size": 388,
+      "hash": "f2b00f3a6d33087354d29609f8aac8d5"
+    },
+    {
+      "id": "第1章",
+      "sourceId": "e65fa88d-8fa7-484f-91ba-e8e659e4b1d5",
+      "name": "第1章",
+      "file": "chapters/4b04919f5bec.json",
+      "size": 56917,
+      "hash": "4b04919f5bec0fc0f1305a5afe2f854b"
+    },
+    {
+      "id": "第2章",
+      "sourceId": "ch-c943ea95-b153-4e4d-9f5c-3ad33f933599",
+      "name": "第2章",
+      "file": "chapters/1d42148785d3.json",
+      "size": 44022,
+      "hash": "1d42148785d3928125beb2d21a42a596"
+    },
+    {
+      "id": "第3章",
+      "sourceId": "ch-d66d93e7-a38e-4671-b75d-464f77700601",
+      "name": "第3章",
+      "file": "chapters/617d35f0e4ef.json",
+      "size": 36435,
+      "hash": "617d35f0e4efa39bbd5723025c6d1ed6"
+    }
+  ],
+  "meta": {
+    "file": "meta.json",
+    "size": 1321427,
+    "hash": "b02a24742228a06fdd75141a4b7e1625"
+  },
+  "assets": {
+    "0dcddd8b4007d0544b01d198f166c7e3": {
+      "type": "audio",
+      "originalName": "枕泉听月录.mp3",
+      "file": "audio/0dcddd8b4007d0544b01d198f166c7e3.mp3",
+      "size": 2745382,
+      "mime": "audio/mpeg"
+    },
+    "d46f987801563cdd2c6de47d75378837": {
+      "type": "audio",
+      "originalName": "人物咳嗽-猫头鹰-01.wav",
+      "file": "audio/d46f987801563cdd2c6de47d75378837.wav",
+      "size": 196816,
+      "mime": "audio/wav"
+    },
+    "1f2d8f7b9903b6aa797454c2fa7b7adf": {
+      "type": "audio",
+      "originalName": "被毯摩擦翻动-猫头鹰-03.wav",
+      "file": "audio/1f2d8f7b9903b6aa797454c2fa7b7adf.wav",
+      "size": 573482,
+      "mime": "audio/wav"
+    },
+    "604f88370ef5e25cf392d80352b9e25f": {
+      "type": "audio",
+      "originalName": "竹涧忘忧.mp3",
+      "file": "audio/604f88370ef5e25cf392d80352b9e25f.mp3",
+      "size": 4508595,
+      "mime": "audio/mpeg"
+    },
+    "29975512d96aebb84b4f1897ca1cc84f": {
+      "type": "audio",
+      "originalName": "被毯摩擦翻动-猫头鹰-06.wav",
+      "file": "audio/29975512d96aebb84b4f1897ca1cc84f.wav",
+      "size": 219602,
+      "mime": "audio/wav"
+    },
+    "00d648618c6dde1c69a989d7ca73eec8": {
+      "type": "audio",
+      "originalName": "吞咽拟音-猫头鹰-01.wav",
+      "file": "audio/00d648618c6dde1c69a989d7ca73eec8.wav",
+      "size": 95282,
+      "mime": "audio/wav"
+    },
+    "bf9d6a601b44c53ec62e9b1e42243241": {
+      "type": "audio",
+      "originalName": "坐隐松烟.mp3",
+      "file": "audio/bf9d6a601b44c53ec62e9b1e42243241.mp3",
+      "size": 4953075,
+      "mime": "audio/mpeg"
+    },
+    "07798912ac22a5aac09fd3804ace9214": {
+      "type": "audio",
+      "originalName": "大雨与雷暴-大音库扩充-01.mp3",
+      "file": "audio/07798912ac22a5aac09fd3804ace9214.mp3",
+      "size": 6320768,
+      "mime": "audio/mpeg"
+    },
+    "1e246a186bde560348f812625e727a06": {
+      "type": "audio",
+      "originalName": "被毯摩擦翻动-猫头鹰-02.wav",
+      "file": "audio/1e246a186bde560348f812625e727a06.wav",
+      "size": 377110,
+      "mime": "audio/wav"
+    },
+    "44ea3a5856cf178ee926f12778cd90fc": {
+      "type": "audio",
+      "originalName": "九霄链峰图.mp3",
+      "file": "audio/44ea3a5856cf178ee926f12778cd90fc.mp3",
+      "size": 6616565,
+      "mime": "audio/mpeg"
+    },
+    "4a844c9c9c227ffa7cb668def3878c77": {
+      "type": "audio",
+      "originalName": "九坊耕织图.mp3",
+      "file": "audio/4a844c9c9c227ffa7cb668def3878c77.mp3",
+      "size": 4116915,
+      "mime": "audio/mpeg"
+    },
+    "fa04fe5f56dab7a9d231164cc345a503": {
+      "type": "audio",
+      "originalName": "被毯摩擦翻动-猫头鹰-04.wav",
+      "file": "audio/fa04fe5f56dab7a9d231164cc345a503.wav",
+      "size": 397878,
+      "mime": "audio/wav"
+    },
+    "7a3e530fdebfc9cb1fa23e4e2fbd1366": {
+      "type": "audio",
+      "originalName": "小口饮水并吞咽-猫头鹰-01.wav",
+      "file": "audio/7a3e530fdebfc9cb1fa23e4e2fbd1366.wav",
+      "size": 448670,
+      "mime": "audio/wav"
+    },
+    "44439360dcd6872add3f4772695e8b92": {
+      "type": "image",
+      "originalName": "甲板暮色江面.png",
+      "file": "images/44439360dcd6872add3f4772695e8b92.png",
+      "size": 2766440,
+      "mime": "image/png"
+    },
+    "217828453161e9a93f277e85a91c4b63": {
+      "type": "image",
+      "originalName": "船舱内昏黄油灯.png",
+      "file": "images/217828453161e9a93f277e85a91c4b63.png",
+      "size": 2650243,
+      "mime": "image/png"
+    },
+    "50b34d426302fb5718844164ab9f56b5": {
+      "type": "image",
+      "originalName": "暴雨夜山神庙泥沼.png",
+      "file": "images/50b34d426302fb5718844164ab9f56b5.png",
+      "size": 2917220,
+      "mime": "image/png"
+    },
+    "88379b40c78d41eb0a237658d82b45f2": {
+      "type": "image",
+      "originalName": "药谷晒药坪暮色.png",
+      "file": "images/88379b40c78d41eb0a237658d82b45f2.png",
+      "size": 3162996,
+      "mime": "image/png"
+    },
+    "7e3ccbfee070c925deef578833d86cd6": {
+      "type": "image",
+      "originalName": "药谷厢房油灯书案.png",
+      "file": "images/7e3ccbfee070c925deef578833d86cd6.png",
+      "size": 2624786,
+      "mime": "image/png"
+    },
+    "2491185c1d27291034458242e6d917ca": {
+      "type": "image",
+      "originalName": "药谷谷口青石牌坊春山桃.png",
+      "file": "images/2491185c1d27291034458242e6d917ca.png",
+      "size": 3426783,
+      "mime": "image/png"
+    },
+    "1378a09eefa49b300916bdfe33c498a4": {
+      "type": "image",
+      "originalName": "青石镇旧医馆门廊秋日.png",
+      "file": "images/1378a09eefa49b300916bdfe33c498a4.png",
+      "size": 3064645,
+      "mime": "image/png"
+    },
+    "7750751ad0ca89fae8522257699f42d6": {
+      "type": "image",
+      "originalName": "医馆后院梧桐深夜.png",
+      "file": "images/7750751ad0ca89fae8522257699f42d6.png",
+      "size": 2794812,
+      "mime": "image/png"
+    },
+    "40ad014093815ac3fed1b5f890467748": {
+      "type": "image",
+      "originalName": "7afdd898-10cb-4157-a619-4f7433dedbfb.webp",
+      "file": "images/40ad014093815ac3fed1b5f890467748.webp",
+      "size": 676574,
+      "mime": "image/webp"
+    },
+    "106d31bb895847e068a9d4406abaee55": {
+      "type": "image",
+      "originalName": "76bdd1203d6b253f2402ba8f.webp",
+      "file": "images/106d31bb895847e068a9d4406abaee55.webp",
+      "size": 128232,
+      "mime": "image/webp"
+    },
+    "4d4f31aa8f768d2903e8412f3b4ec0c3": {
+      "type": "image",
+      "originalName": "5bd23314-15dc-4b9e-a883-ad4f52237e31.webp",
+      "file": "images/4d4f31aa8f768d2903e8412f3b4ec0c3.webp",
+      "size": 715326,
+      "mime": "image/webp"
+    },
+    "c6731bc5169e88d59288c9d1f6ba01bc": {
+      "type": "image",
+      "originalName": "76f35a5c7ccf3c2743e6eefa.webp",
+      "file": "images/c6731bc5169e88d59288c9d1f6ba01bc.webp",
+      "size": 133738,
+      "mime": "image/webp"
+    },
+    "41e2fcfc28e74d467c7af3555a0a09d2": {
+      "type": "image",
+      "originalName": "d2d3b5c8-73df-4ac3-980d-ece873147269.webp",
+      "file": "images/41e2fcfc28e74d467c7af3555a0a09d2.webp",
+      "size": 653964,
+      "mime": "image/webp"
+    },
+    "1ccd69bc4755c305cc2c87d910c7b5e1": {
+      "type": "image",
+      "originalName": "9f15d90a5d490ac6a5be3430.webp",
+      "file": "images/1ccd69bc4755c305cc2c87d910c7b5e1.webp",
+      "size": 118426,
+      "mime": "image/webp"
+    },
+    "c985d3fca4cbcc760888b5e1e43722ef": {
+      "type": "image",
+      "originalName": "bda71e16-4e8d-4fab-b2b5-35409005b34c.webp",
+      "file": "images/c985d3fca4cbcc760888b5e1e43722ef.webp",
+      "size": 799668,
+      "mime": "image/webp"
+    },
+    "1ff742be7147086c39919eed9a4b54ef": {
+      "type": "image",
+      "originalName": "c2bf24c499960f5279719c1e.webp",
+      "file": "images/1ff742be7147086c39919eed9a4b54ef.webp",
+      "size": 142370,
+      "mime": "image/webp"
+    },
+    "95e4ebee495ee2f7f701d31800a5b93e": {
+      "type": "image",
+      "originalName": "2bc1484f-ddbb-4358-833f-b9d4f807ca74.webp",
+      "file": "images/95e4ebee495ee2f7f701d31800a5b93e.webp",
+      "size": 691244,
+      "mime": "image/webp"
+    },
+    "e2fe6c076986b83d1790c42db8d3f179": {
+      "type": "image",
+      "originalName": "f173ff0637c466bf1672eda3.webp",
+      "file": "images/e2fe6c076986b83d1790c42db8d3f179.webp",
+      "size": 125118,
+      "mime": "image/webp"
+    },
+    "4562d3504e47b93cacc1c3e384ed3d97": {
+      "type": "font",
+      "originalName": "lxgw-wenkai-screen.ttf",
+      "file": "fonts/4562d3504e47b93cacc1c3e384ed3d97.ttf",
+      "size": 26095590,
+      "mime": "font/ttf"
+    },
+    "f8c38c4d3b65c7a13fc277d8f5be91da": {
+      "type": "image",
+      "originalName": "license.txt",
+      "file": "images/f8c38c4d3b65c7a13fc277d8f5be91da.txt",
+      "size": 2004,
+      "mime": "application/octet-stream"
+    },
+    "d4265169927c4f0ca561b492a74ea0b8": {
+      "type": "image",
+      "originalName": "cover.webp",
+      "file": "images/d4265169927c4f0ca561b492a74ea0b8.webp",
+      "size": 510312,
+      "mime": "image/webp"
+    },
+    "b5d12f729c74d3fbabd4ddfe091ab698": {
+      "type": "image",
+      "originalName": "emblem.png",
+      "file": "images/b5d12f729c74d3fbabd4ddfe091ab698.png",
+      "size": 3261,
+      "mime": "image/png"
+    },
+    "d55ef07b2c6c0d54f6fbbe84f07c8a5c": {
+      "type": "image",
+      "originalName": "lxgw-wenkai-screen-license.txt",
+      "file": "images/d55ef07b2c6c0d54f6fbbe84f07c8a5c.txt",
+      "size": 6026,
+      "mime": "application/octet-stream"
+    }
+  },
+  "pathToHash": {
+    "bgm/枕泉听月录.mp3": "audio/0dcddd8b4007d0544b01d198f166c7e3.mp3",
+    "0dcddd8b4007d0544b01d198f166c7e3": "audio/0dcddd8b4007d0544b01d198f166c7e3.mp3",
+    "se/人物咳嗽-猫头鹰-01.wav": "audio/d46f987801563cdd2c6de47d75378837.wav",
+    "d46f987801563cdd2c6de47d75378837": "audio/d46f987801563cdd2c6de47d75378837.wav",
+    "se/被毯摩擦翻动-猫头鹰-03.wav": "audio/1f2d8f7b9903b6aa797454c2fa7b7adf.wav",
+    "1f2d8f7b9903b6aa797454c2fa7b7adf": "audio/1f2d8f7b9903b6aa797454c2fa7b7adf.wav",
+    "bgm/竹涧忘忧.mp3": "audio/604f88370ef5e25cf392d80352b9e25f.mp3",
+    "604f88370ef5e25cf392d80352b9e25f": "audio/604f88370ef5e25cf392d80352b9e25f.mp3",
+    "se/被毯摩擦翻动-猫头鹰-06.wav": "audio/29975512d96aebb84b4f1897ca1cc84f.wav",
+    "29975512d96aebb84b4f1897ca1cc84f": "audio/29975512d96aebb84b4f1897ca1cc84f.wav",
+    "se/吞咽拟音-猫头鹰-01.wav": "audio/00d648618c6dde1c69a989d7ca73eec8.wav",
+    "00d648618c6dde1c69a989d7ca73eec8": "audio/00d648618c6dde1c69a989d7ca73eec8.wav",
+    "bgm/坐隐松烟.mp3": "audio/bf9d6a601b44c53ec62e9b1e42243241.mp3",
+    "bf9d6a601b44c53ec62e9b1e42243241": "audio/bf9d6a601b44c53ec62e9b1e42243241.mp3",
+    "se/大雨与雷暴-大音库扩充-01.mp3": "audio/07798912ac22a5aac09fd3804ace9214.mp3",
+    "07798912ac22a5aac09fd3804ace9214": "audio/07798912ac22a5aac09fd3804ace9214.mp3",
+    "se/被毯摩擦翻动-猫头鹰-02.wav": "audio/1e246a186bde560348f812625e727a06.wav",
+    "1e246a186bde560348f812625e727a06": "audio/1e246a186bde560348f812625e727a06.wav",
+    "bgm/九霄链峰图.mp3": "audio/44ea3a5856cf178ee926f12778cd90fc.mp3",
+    "44ea3a5856cf178ee926f12778cd90fc": "audio/44ea3a5856cf178ee926f12778cd90fc.mp3",
+    "bgm/九坊耕织图.mp3": "audio/4a844c9c9c227ffa7cb668def3878c77.mp3",
+    "4a844c9c9c227ffa7cb668def3878c77": "audio/4a844c9c9c227ffa7cb668def3878c77.mp3",
+    "se/被毯摩擦翻动-猫头鹰-04.wav": "audio/fa04fe5f56dab7a9d231164cc345a503.wav",
+    "fa04fe5f56dab7a9d231164cc345a503": "audio/fa04fe5f56dab7a9d231164cc345a503.wav",
+    "se/小口饮水并吞咽-猫头鹰-01.wav": "audio/7a3e530fdebfc9cb1fa23e4e2fbd1366.wav",
+    "7a3e530fdebfc9cb1fa23e4e2fbd1366": "audio/7a3e530fdebfc9cb1fa23e4e2fbd1366.wav",
+    "backgrounds/甲板暮色江面.png": "images/44439360dcd6872add3f4772695e8b92.png",
+    "44439360dcd6872add3f4772695e8b92": "images/44439360dcd6872add3f4772695e8b92.png",
+    "backgrounds/船舱内昏黄油灯.png": "images/217828453161e9a93f277e85a91c4b63.png",
+    "217828453161e9a93f277e85a91c4b63": "images/217828453161e9a93f277e85a91c4b63.png",
+    "backgrounds/暴雨夜山神庙泥沼.png": "images/50b34d426302fb5718844164ab9f56b5.png",
+    "50b34d426302fb5718844164ab9f56b5": "images/50b34d426302fb5718844164ab9f56b5.png",
+    "backgrounds/药谷晒药坪暮色.png": "images/88379b40c78d41eb0a237658d82b45f2.png",
+    "88379b40c78d41eb0a237658d82b45f2": "images/88379b40c78d41eb0a237658d82b45f2.png",
+    "backgrounds/药谷厢房油灯书案.png": "images/7e3ccbfee070c925deef578833d86cd6.png",
+    "7e3ccbfee070c925deef578833d86cd6": "images/7e3ccbfee070c925deef578833d86cd6.png",
+    "backgrounds/药谷谷口青石牌坊春山桃.png": "images/2491185c1d27291034458242e6d917ca.png",
+    "2491185c1d27291034458242e6d917ca": "images/2491185c1d27291034458242e6d917ca.png",
+    "backgrounds/青石镇旧医馆门廊秋日.png": "images/1378a09eefa49b300916bdfe33c498a4.png",
+    "1378a09eefa49b300916bdfe33c498a4": "images/1378a09eefa49b300916bdfe33c498a4.png",
+    "backgrounds/医馆后院梧桐深夜.png": "images/7750751ad0ca89fae8522257699f42d6.png",
+    "7750751ad0ca89fae8522257699f42d6": "images/7750751ad0ca89fae8522257699f42d6.png",
+    "characters/7afdd898-10cb-4157-a619-4f7433dedbfb.webp": "images/40ad014093815ac3fed1b5f890467748.webp",
+    "40ad014093815ac3fed1b5f890467748": "images/40ad014093815ac3fed1b5f890467748.webp",
+    "characters/.generated/dialogue-portraits/76bdd1203d6b253f2402ba8f.webp": "images/106d31bb895847e068a9d4406abaee55.webp",
+    "106d31bb895847e068a9d4406abaee55": "images/106d31bb895847e068a9d4406abaee55.webp",
+    "characters/5bd23314-15dc-4b9e-a883-ad4f52237e31.webp": "images/4d4f31aa8f768d2903e8412f3b4ec0c3.webp",
+    "4d4f31aa8f768d2903e8412f3b4ec0c3": "images/4d4f31aa8f768d2903e8412f3b4ec0c3.webp",
+    "characters/.generated/dialogue-portraits/76f35a5c7ccf3c2743e6eefa.webp": "images/c6731bc5169e88d59288c9d1f6ba01bc.webp",
+    "c6731bc5169e88d59288c9d1f6ba01bc": "images/c6731bc5169e88d59288c9d1f6ba01bc.webp",
+    "characters/d2d3b5c8-73df-4ac3-980d-ece873147269.webp": "images/41e2fcfc28e74d467c7af3555a0a09d2.webp",
+    "41e2fcfc28e74d467c7af3555a0a09d2": "images/41e2fcfc28e74d467c7af3555a0a09d2.webp",
+    "characters/.generated/dialogue-portraits/9f15d90a5d490ac6a5be3430.webp": "images/1ccd69bc4755c305cc2c87d910c7b5e1.webp",
+    "1ccd69bc4755c305cc2c87d910c7b5e1": "images/1ccd69bc4755c305cc2c87d910c7b5e1.webp",
+    "characters/bda71e16-4e8d-4fab-b2b5-35409005b34c.webp": "images/c985d3fca4cbcc760888b5e1e43722ef.webp",
+    "c985d3fca4cbcc760888b5e1e43722ef": "images/c985d3fca4cbcc760888b5e1e43722ef.webp",
+    "characters/.generated/dialogue-portraits/c2bf24c499960f5279719c1e.webp": "images/1ff742be7147086c39919eed9a4b54ef.webp",
+    "1ff742be7147086c39919eed9a4b54ef": "images/1ff742be7147086c39919eed9a4b54ef.webp",
+    "characters/2bc1484f-ddbb-4358-833f-b9d4f807ca74.webp": "images/95e4ebee495ee2f7f701d31800a5b93e.webp",
+    "95e4ebee495ee2f7f701d31800a5b93e": "images/95e4ebee495ee2f7f701d31800a5b93e.webp",
+    "characters/.generated/dialogue-portraits/f173ff0637c466bf1672eda3.webp": "images/e2fe6c076986b83d1790c42db8d3f179.webp",
+    "e2fe6c076986b83d1790c42db8d3f179": "images/e2fe6c076986b83d1790c42db8d3f179.webp",
+    "fonts/lxgw-wenkai-screen.ttf": "fonts/4562d3504e47b93cacc1c3e384ed3d97.ttf",
+    "4562d3504e47b93cacc1c3e384ed3d97": "fonts/4562d3504e47b93cacc1c3e384ed3d97.ttf",
+    "ui/presets/atlas-icons/license.txt": "images/f8c38c4d3b65c7a13fc277d8f5be91da.txt",
+    "f8c38c4d3b65c7a13fc277d8f5be91da": "images/f8c38c4d3b65c7a13fc277d8f5be91da.txt",
+    "ui/presets/atlas-rain-on-the-river/cover.webp": "images/d4265169927c4f0ca561b492a74ea0b8.webp",
+    "d4265169927c4f0ca561b492a74ea0b8": "images/d4265169927c4f0ca561b492a74ea0b8.webp",
+    "ui/presets/atlas-rain-on-the-river/emblem.png": "images/b5d12f729c74d3fbabd4ddfe091ab698.png",
+    "b5d12f729c74d3fbabd4ddfe091ab698": "images/b5d12f729c74d3fbabd4ddfe091ab698.png",
+    "ui/presets/comic-ink/lxgw-wenkai-screen-license.txt": "images/d55ef07b2c6c0d54f6fbbe84f07c8a5c.txt",
+    "d55ef07b2c6c0d54f6fbbe84f07c8a5c": "images/d55ef07b2c6c0d54f6fbbe84f07c8a5c.txt",
+    "枕泉听月录.mp3": "audio/0dcddd8b4007d0544b01d198f166c7e3.mp3",
+    "人物咳嗽-猫头鹰-01.wav": "audio/d46f987801563cdd2c6de47d75378837.wav",
+    "被毯摩擦翻动-猫头鹰-03.wav": "audio/1f2d8f7b9903b6aa797454c2fa7b7adf.wav",
+    "竹涧忘忧.mp3": "audio/604f88370ef5e25cf392d80352b9e25f.mp3",
+    "被毯摩擦翻动-猫头鹰-06.wav": "audio/29975512d96aebb84b4f1897ca1cc84f.wav",
+    "吞咽拟音-猫头鹰-01.wav": "audio/00d648618c6dde1c69a989d7ca73eec8.wav",
+    "坐隐松烟.mp3": "audio/bf9d6a601b44c53ec62e9b1e42243241.mp3",
+    "大雨与雷暴-大音库扩充-01.mp3": "audio/07798912ac22a5aac09fd3804ace9214.mp3",
+    "被毯摩擦翻动-猫头鹰-02.wav": "audio/1e246a186bde560348f812625e727a06.wav",
+    "九霄链峰图.mp3": "audio/44ea3a5856cf178ee926f12778cd90fc.mp3",
+    "九坊耕织图.mp3": "audio/4a844c9c9c227ffa7cb668def3878c77.mp3",
+    "被毯摩擦翻动-猫头鹰-04.wav": "audio/fa04fe5f56dab7a9d231164cc345a503.wav",
+    "小口饮水并吞咽-猫头鹰-01.wav": "audio/7a3e530fdebfc9cb1fa23e4e2fbd1366.wav",
+    "甲板暮色江面.png": "images/44439360dcd6872add3f4772695e8b92.png",
+    "船舱内昏黄油灯.png": "images/217828453161e9a93f277e85a91c4b63.png",
+    "暴雨夜山神庙泥沼.png": "images/50b34d426302fb5718844164ab9f56b5.png",
+    "药谷晒药坪暮色.png": "images/88379b40c78d41eb0a237658d82b45f2.png",
+    "药谷厢房油灯书案.png": "images/7e3ccbfee070c925deef578833d86cd6.png",
+    "药谷谷口青石牌坊春山桃.png": "images/2491185c1d27291034458242e6d917ca.png",
+    "青石镇旧医馆门廊秋日.png": "images/1378a09eefa49b300916bdfe33c498a4.png",
+    "医馆后院梧桐深夜.png": "images/7750751ad0ca89fae8522257699f42d6.png",
+    "7afdd898-10cb-4157-a619-4f7433dedbfb.webp": "images/40ad014093815ac3fed1b5f890467748.webp",
+    "76bdd1203d6b253f2402ba8f.webp": "images/106d31bb895847e068a9d4406abaee55.webp",
+    "5bd23314-15dc-4b9e-a883-ad4f52237e31.webp": "images/4d4f31aa8f768d2903e8412f3b4ec0c3.webp",
+    "76f35a5c7ccf3c2743e6eefa.webp": "images/c6731bc5169e88d59288c9d1f6ba01bc.webp",
+    "d2d3b5c8-73df-4ac3-980d-ece873147269.webp": "images/41e2fcfc28e74d467c7af3555a0a09d2.webp",
+    "9f15d90a5d490ac6a5be3430.webp": "images/1ccd69bc4755c305cc2c87d910c7b5e1.webp",
+    "bda71e16-4e8d-4fab-b2b5-35409005b34c.webp": "images/c985d3fca4cbcc760888b5e1e43722ef.webp",
+    "c2bf24c499960f5279719c1e.webp": "images/1ff742be7147086c39919eed9a4b54ef.webp",
+    "2bc1484f-ddbb-4358-833f-b9d4f807ca74.webp": "images/95e4ebee495ee2f7f701d31800a5b93e.webp",
+    "f173ff0637c466bf1672eda3.webp": "images/e2fe6c076986b83d1790c42db8d3f179.webp",
+    "lxgw-wenkai-screen.ttf": "fonts/4562d3504e47b93cacc1c3e384ed3d97.ttf",
+    "license.txt": "images/f8c38c4d3b65c7a13fc277d8f5be91da.txt",
+    "cover.webp": "images/d4265169927c4f0ca561b492a74ea0b8.webp",
+    "emblem.png": "images/b5d12f729c74d3fbabd4ddfe091ab698.png",
+    "lxgw-wenkai-screen-license.txt": "images/d55ef07b2c6c0d54f6fbbe84f07c8a5c.txt"
+  },
+  "galleryThumbnails": {
+    "version": 1,
+    "maxEdge": 512,
+    "variants": {
+      "images/44439360dcd6872add3f4772695e8b92.png": "gallery-thumbnails/44439360dcd6872add3f4772695e8b92.webp",
+      "images/217828453161e9a93f277e85a91c4b63.png": "gallery-thumbnails/217828453161e9a93f277e85a91c4b63.webp",
+      "images/50b34d426302fb5718844164ab9f56b5.png": "gallery-thumbnails/50b34d426302fb5718844164ab9f56b5.webp",
+      "images/1378a09eefa49b300916bdfe33c498a4.png": "gallery-thumbnails/1378a09eefa49b300916bdfe33c498a4.webp",
+      "images/88379b40c78d41eb0a237658d82b45f2.png": "gallery-thumbnails/88379b40c78d41eb0a237658d82b45f2.webp",
+      "images/2491185c1d27291034458242e6d917ca.png": "gallery-thumbnails/2491185c1d27291034458242e6d917ca.webp",
+      "images/7750751ad0ca89fae8522257699f42d6.png": "gallery-thumbnails/7750751ad0ca89fae8522257699f42d6.webp",
+      "images/7e3ccbfee070c925deef578833d86cd6.png": "gallery-thumbnails/7e3ccbfee070c925deef578833d86cd6.webp"
+    }
+  }
+}

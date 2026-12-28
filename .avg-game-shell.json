@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 2,
+  "platform": "win32",
+  "arch": "x64",
+  "electronVersion": "41.1.1",
+  "generatorHash": "f9a7f551ded6af022253f559fe9c864747592607752e71efc4e4249ae5d583cf",
+  "runtime": {
+    "bytecode": true,
+    "lgcrypto": true
+  }
+}
